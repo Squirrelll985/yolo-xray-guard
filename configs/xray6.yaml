@@ -1,0 +1,11 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: knife
+  1: scissors
+  2: firearm
+  3: lighter
+  4: sprayer
+  5: fireworks

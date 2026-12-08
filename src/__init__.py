@@ -1,0 +1,1 @@
+"""XrayGuard application package."""
